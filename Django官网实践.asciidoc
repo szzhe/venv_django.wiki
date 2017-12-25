@@ -22,7 +22,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'cmdb',
         'USER': 'root',
-        'PASSWORD': '4305201f0a6ed49e',
+        'PASSWORD': '***',
         'HOST': '127.0.0.1',
         'PORT': 3306,
         'CHARSET': 'utf8',
@@ -65,7 +65,7 @@ Navcat for mysql
 主机名或IP地址 localhost 
 用户名、密码：数据库连接信息
 SSH：
-主机名或IP地址 180.76.239.231 
+主机名或IP地址 百度云 
 用户名、密码：服务器连接信息
 -----------------------------------------------------
 
